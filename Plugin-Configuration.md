@@ -38,13 +38,13 @@ Default value: `${baseDir}/target/.spotlessDepCache`
 
 A directory to save cache files for the resolved [dynamic dependency](https://github.com/moznion/sbt-spotless#dynamic-dependency).
 
-### `disableDynamicDependencyResolving`: `Boolean`
+### `disableDynamicDependencyResolving`: Boolean
 
 Default value: `false`
 
 Specifier to disable [dynamic dependency](https://github.com/moznion/sbt-spotless#dynamic-dependency) resolving or not. If you disable the resolution by this parameter, you have to specify the dependency explicitly in your `build.sbt`.
 
-### `disableDynamicDependencyCache`: `Boolean`
+### `disableDynamicDependencyCache`: Boolean
 
 Default value: `false`
 
