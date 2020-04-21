@@ -32,4 +32,4 @@ lazy val root = (project in file("."))
 
 ## Detailed Configurations
 
-- [Plugin Configuration]()
+- [Plugin Configuration](./Plugin-Configuration)
