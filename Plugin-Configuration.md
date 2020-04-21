@@ -1,3 +1,5 @@
+formatter acrossing plugin configuration.
+
 ## Example
 
 ```sbt
