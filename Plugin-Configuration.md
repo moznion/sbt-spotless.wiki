@@ -14,7 +14,11 @@ lazy val root = (project in file("."))
   )
 ```
 
-## Description
+## Setting Key
+
+`spotless`: `SpotlessConfig`
+
+## Items
 
 ### `baseDir`: [Target](./Target-Type)
 
