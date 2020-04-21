@@ -28,8 +28,8 @@ lazy val root = (project in file("."))
 
 ## Data Type for Configuration
 
-- [Target](./Target)
+- [Target](./Target-Type)
 
 ## Detailed Configurations
 
-- [Plugin Configuration](./plugin_configuration)
+- [Plugin Configuration]()
