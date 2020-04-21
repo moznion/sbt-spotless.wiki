@@ -24,7 +24,7 @@ lazy val root = (project in file("."))
 
 **Default value**: `false`
 
-A specifier whether to enable paddedCell mode or not. For more detail, please refer to the following doc: https://github.com/diffplug/spotless/blob/master/PADDEDCELL.md
+A specifier of whether to enable paddedCell mode or not. For more detail, please refer to the following doc: https://github.com/diffplug/spotless/blob/master/PADDEDCELL.md
 
 ### `lineEndings`: LineEnding
 
@@ -60,4 +60,4 @@ seq of files to exclude from the target fo checking/formatting.
 
 **Default value**: `true`
 
-A specifier whether to enable this formatter or not.
+A specifier of whether to enable this formatter or not.
