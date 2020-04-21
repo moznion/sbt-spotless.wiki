@@ -33,3 +33,10 @@ lazy val root = (project in file("."))
 ## Detailed Configurations
 
 - [Plugin Configuration](./Plugin-Configuration)
+- [Formatter Common Configuration](./Formatter-Common-Configuration)
+- [Java](./Java-Configuration)
+- [Scala](./Scala-Configuration)
+- [Kotlin](./Kotlin-Configuration)
+- [Groovy](./Groovy-Configuration)
+- [cpp](./cpp-Configuration)
+- [SQL](./SQL-Configuration)
