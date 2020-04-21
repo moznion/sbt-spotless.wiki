@@ -1,6 +1,6 @@
 This page describes configurations for sbt-spotless.
 
-## example
+## Example
 
 ### Format Java files by [google-java-format](https://github.com/google/google-java-format)
 
@@ -25,6 +25,10 @@ lazy val root = (project in file("."))
     ),
   )
 ```
+
+## Data Type for Configuration
+
+- [Target](./Target)
 
 ## Detailed Configurations
 
