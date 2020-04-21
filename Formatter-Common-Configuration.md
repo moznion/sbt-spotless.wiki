@@ -7,13 +7,13 @@ lazy val root = (project in file("."))
   .settings(
     name := "Example",
     spotlessJava := JavaConfig(
-      paddedCell: Boolean = false,
-      lineEndings: LineEnding = null,
-      encoding: Charset = null,
-      exceptionPolicy: FormatExceptionPolicy = null,
-      target: Seq[Target] = null,
-      targetExclude: Seq[Target] = null,
-      enabled: Boolean = true,
+      paddedCell = false,
+      lineEndings = null,
+      encoding = null,
+      exceptionPolicy = null,
+      target = null,
+      targetExclude = null,
+      enabled = true,
     ),
   )
 ```
