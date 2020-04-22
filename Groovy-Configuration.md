@@ -51,6 +51,8 @@ grEclipse = GrEclipseConfig(
 
 The version of Groovy-Eclipse.
 
+Supported versions are on the following: https://github.com/diffplug/spotless/tree/master/lib-extra/src/main/resources/com/diffplug/spotless/extra/groovy_eclipse_formatter
+
 ##### `configFiles`: Seq[Files]
 
 **default value**: empty list
