@@ -28,22 +28,7 @@ This configuration accepts to embed [Formatter Common Configuration](./Formatter
 
 ## Items
 
-### importOrder: Seq[String]
-**Default Value**: no value
-
-A seq of import order for java files.
-
-### importOrderFile: File
-**Default Value**: no value
-
-A file that contains import order for java files.
-
-### removeUnusedImports: Boolean
-**Default Value**: `false`
-
-A specifier of whether to remove unused imports or not.
-
-### googleJavaFormat: GoogleJavaFormatConfig
+### `googleJavaFormat`: GoogleJavaFormatConfig
 
 **Default Value**: no value
 
@@ -60,8 +45,69 @@ googleJavaFormat = GoogleJavaFormatConfig(
 
 ##### `version`: String
 
+**default value**: depends on dependent Spotless version
+
+The version of [google-java-format](https://github.com/google/google-java-format).
+
 ##### `style`: String
 
-### eclipseJava: EclipseJavaConfig = null,
-### licenseHeader: JavaLicenseStringHeaderConfig = null,
-### licenseHeaderFile: JavaLicenseFileHeaderConfig = null,
+**default value**: depends on dependent Spotless version
+
+A style name for [google-java-format](https://github.com/google/google-java-format).
+Please refer to the following code: https://github.com/google/google-java-format/blob/master/core/src/main/java/com/google/googlejavaformat/java/JavaFormatterOptions.java
+
+### `eclipseJava`: EclipseJavaConfig = null,
+
+**Default Value**: no value
+
+#### Example
+
+```sbt
+eclipseJava = GoogleJavaFormatConfig(
+  version = null,
+  configFiles = null,
+)
+```
+
+#### Items
+
+##### `version`: String
+
+**default value**: depends on dependent Spotless version
+
+The version of Eclipse jdt Formetter.
+
+##### `configFiles`: Seq[File]
+
+**default value**: empty list
+
+Configuration files for Eclipse jdt Formatter.
+
+### `importOrder`: Seq[String]
+**Default Value**: no value
+
+A seq of import order for java files.
+
+### `importOrderFile`: File
+**Default Value**: no value
+
+A file that contains import order for java files.
+
+### `removeUnusedImports`: Boolean
+**Default Value**: `false`
+
+A specifier of whether to remove unused imports or not.
+
+### `licenseHeader`: JavaLicenseStringHeaderConfig
+
+**default value**: null
+
+License header string to prefix a that before the package statement.
+
+**default value**: 
+
+### `licenseHeaderFile`: JavaLicenseFileHeaderConfig
+
+**default value**: null
+
+License header file to prefix a that before the package statement.
