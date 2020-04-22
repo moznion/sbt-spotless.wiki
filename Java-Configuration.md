@@ -108,8 +108,6 @@ A specifier of whether to remove unused imports or not.
 
 License header string to prefix a that before the package statement.
 
-**default value**: 
-
 ### `licenseHeaderFile`: JavaLicenseFileHeaderConfig
 
 **default value**: null
