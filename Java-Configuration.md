@@ -32,6 +32,8 @@ This configuration accepts to embed [Formatter Common Configuration](./Formatter
 
 **Default Value**: no value
 
+The formatter configuration for [google-java-format](https://github.com/google/google-java-format).
+
 #### Example
 
 ```sbt
@@ -47,7 +49,7 @@ googleJavaFormat = GoogleJavaFormatConfig(
 
 **default value**: depends on dependent Spotless version
 
-The version of [google-java-format](https://github.com/google/google-java-format).
+The version of google-java-format.
 
 ##### `style`: String
 
@@ -59,6 +61,8 @@ Please refer to the following code: https://github.com/google/google-java-format
 ### `eclipseJava`: EclipseJavaConfig = null,
 
 **Default Value**: no value
+
+Ther formatter configuration for Eclipse jdt Formatter.
 
 #### Example
 
