@@ -5,6 +5,8 @@ This page describes configurations for sbt-spotless.
 ### Format Java files by [google-java-format](https://github.com/google/google-java-format)
 
 ```sbt
+import net.moznion.sbt.spotless.config._
+
 lazy val root = (project in file("."))
   .settings(
     name := "Example",
@@ -17,6 +19,8 @@ lazy val root = (project in file("."))
 ### Format Scala files by [scalafmt](https://scalameta.org/scalafmt/)
 
 ```sbt
+import net.moznion.sbt.spotless.config._
+
 lazy val root = (project in file("."))
   .settings(
     name := "Example",
