@@ -28,7 +28,7 @@ This configuration accepts to embed [Formatter Common Configuration](./Formatter
 
 ## Items
 
-### `ktlintConfig`: KtlintConfig
+### `ktlint`: KtlintConfig
 
 **Default Value**: no value
 
