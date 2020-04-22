@@ -58,7 +58,7 @@ The version of google-java-format.
 A style name for [google-java-format](https://github.com/google/google-java-format).
 Please refer to the following code: https://github.com/google/google-java-format/blob/master/core/src/main/java/com/google/googlejavaformat/java/JavaFormatterOptions.java
 
-### `eclipseJava`: EclipseJavaConfig = null,
+### `eclipseJava`: EclipseJavaConfig
 
 **Default Value**: no value
 
