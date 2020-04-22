@@ -62,12 +62,12 @@ Configuration files for Groovy Eclipse Formatter.
 ### `importOrder`: Seq[String]
 **Default Value**: no value
 
-A seq of import order for java files.
+A seq of import order for groovy files.
 
 ### `importOrderFile`: File
 **Default Value**: no value
 
-A file that contains import order for java files.
+A file that contains import order for groovy files.
 
 ### `licenseHeader`: JavaLicenseStringHeaderConfig
 
