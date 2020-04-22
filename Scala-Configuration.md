@@ -32,6 +32,17 @@ This configuration accepts to embed [Formatter Common Configuration](./Formatter
 
 The formatter configuration for [Scalafmt](https://scalameta.org/scalafmt/).
 
+#### Example
+
+```sbt
+scalafmt = ScalaFmtConfig(
+  version = null,
+  style = null,
+)
+```
+
+#### Items
+
 ##### `version`: String
 
 **default value**: depends on dependent Spotless version
