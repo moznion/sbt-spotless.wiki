@@ -60,6 +60,8 @@ eclipseCpp = EclipseCppConfig(
 
 The version of Eclipse cdt Formatter.
 
+Supported versions are on the following: https://github.com/diffplug/spotless/tree/master/lib-extra/src/main/resources/com/diffplug/spotless/extra/eclipse_cdt_formatter
+
 ##### `configFiles`: Seq[File]
 
 **Default Value**: empty list
