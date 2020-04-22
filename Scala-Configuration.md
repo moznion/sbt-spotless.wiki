@@ -3,6 +3,8 @@ Scala formatter configuration.
 ## Example
 
 ```sbt
+import net.moznion.sbt.spotless.config._
+
 lazy val root = (project in file("."))
   .settings(
     name := "Example",
