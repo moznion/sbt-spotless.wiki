@@ -55,20 +55,6 @@ The version of Groovy-Eclipse.
 
 Configuration files for Groovy Eclipse Formatter.
 
-### `licenseHeader`: KotlinLicenseStringHeaderConfig
-
-**default value**: null
-
-License header string to prefix a that before the package statement.
-
-**default value**: 
-
-### `licenseHeaderFile`: KotlinLicenseFileHeaderConfig
-
-**default value**: null
-
-License header file to prefix a that before the package statement.
-
 ### `importOrder`: Seq[String]
 **Default Value**: no value
 
