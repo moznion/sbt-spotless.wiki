@@ -30,7 +30,7 @@ lazy val root = (project in file("."))
   )
 ```
 
-## Data Type for Configuration
+## Data Types for Configuration
 
 - [Target](./Target-Type)
 
