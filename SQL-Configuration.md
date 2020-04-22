@@ -27,6 +27,7 @@ This configuration accepts to embed [Formatter Common Configuration](./Formatter
 ## Items
 
 ### `dbeaver`: DBeaverConfig
+**Default Value**: no value
 
 Configuration for [DBeaver](https://dbeaver.io/) to format/check the SQL files.
 
@@ -41,5 +42,6 @@ dbeaver = DBeaverConfig(
 #### Items
 
 ##### `configFiles`: Seq[File]
+**Default Value**: empty list
 
 Configuration files for DBeaver.
