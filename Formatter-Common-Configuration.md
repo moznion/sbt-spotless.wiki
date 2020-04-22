@@ -3,6 +3,8 @@ Formatter Common Configuration is a configuration to embed into each formatter c
 ## Example
 
 ```sbt
+import net.moznion.sbt.spotless.config._
+
 lazy val root = (project in file("."))
   .settings(
     name := "Example",
