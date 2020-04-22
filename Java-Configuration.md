@@ -62,7 +62,7 @@ Please refer to the following code: https://github.com/google/google-java-format
 
 **Default Value**: no value
 
-Ther formatter configuration for Eclipse jdt Formatter.
+The formatter configuration for Eclipse jdt Formatter.
 
 #### Example
 
