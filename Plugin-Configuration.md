@@ -1,4 +1,4 @@
-formatter across plugin configuration.
+Plugin configuration; across the formatters.
 
 ## Example
 
