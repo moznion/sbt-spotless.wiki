@@ -49,10 +49,10 @@ scalafmt = ScalafmtConfig(
 
 **default value**: depends on dependent Spotless version
 
-The version of Eclipse jdt Formetter.
+The version of Scalafmt.
 
 ##### `configFile`: File
 
 **default value**: empty
 
-Configuration file for scalafmt.
+Configuration file for Scalafmt.
