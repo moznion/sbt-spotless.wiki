@@ -9,11 +9,11 @@ lazy val root = (project in file("."))
   .settings(
     name := "Example",
     spotless := SpotlessConfig(
-      baseDir: Target = null,
-      dynamicDependencyWorkingDir: Target = null,
-      dynamicDependencyCacheDir: Target = null,
-      disableDynamicDependencyCache: Boolean = false,
-      disableDynamicDependencyResolving: Boolean = false,
+      baseDir = null,
+      dynamicDependencyWorkingDir = null,
+      dynamicDependencyCacheDir = null,
+      disableDynamicDependencyCache = false,
+      disableDynamicDependencyResolving = false,
     ),
   )
 ```
