@@ -7,7 +7,7 @@ lazy val root = (project in file("."))
   .settings(
     name := "Example",
     spotlessScala := ScalaConfig(
-      scalafmt = ScalaFmtConfig(),
+      scalafmt = ScalafmtConfig(),
     ),
   )
 ```
@@ -26,7 +26,7 @@ This configuration accepts to embed [Formatter Common Configuration](./Formatter
 
 ## Items
 
-### `scalafmt`: ScalaFmtConfig
+### `scalafmt`: ScalafmtConfig
 
 **Default Value**: no value
 
@@ -35,7 +35,7 @@ The formatter configuration for [Scalafmt](https://scalameta.org/scalafmt/).
 #### Example
 
 ```sbt
-scalafmt = ScalaFmtConfig(
+scalafmt = ScalafmtConfig(
   version = null,
   style = null,
 )
