@@ -83,6 +83,8 @@ eclipseJava = GoogleJavaFormatConfig(
 
 The version of Eclipse jdt Formetter.
 
+Supported versions are on the following: https://github.com/diffplug/spotless/tree/master/lib-extra/src/main/resources/com/diffplug/spotless/extra/eclipse_jdt_formatter
+
 ##### `configFiles`: Seq[File]
 
 **default value**: empty list
