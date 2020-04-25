@@ -32,13 +32,15 @@ The base directory for this plugin.
 
 ### `dynamicDependencyWorkingDir`: [Target](./Target-Type)
 
-**Default value**: `${baseDir}/target`
+**Default value**: `${baseDir}/${target.value}`
 
 A directory to resolve and install the [dynamic dependency](https://github.com/moznion/sbt-spotless#dynamic-dependency).
 
+for more information about `${target.value}`: https://www.scala-sbt.org/1.x/docs/Best-Practices.html#Don%E2%80%99t+hard+code
+
 ### `dynamicDependencyCacheDir`: [Target](./Target-Type)
 
-**Default value**: `${baseDir}/target/.spotlessDepCache`
+**Default value**: `${dynamicDependencyWorkingDir}/.spotlessDepCache`
 
 A directory to save cache files for the resolved [dynamic dependency](https://github.com/moznion/sbt-spotless#dynamic-dependency).
 
