@@ -32,7 +32,7 @@ The base directory for this plugin.
 
 ### `dynamicDependencyWorkingDir`: [Target](./Target-Type)
 
-**Default value**: `${baseDir}/${target.value}`
+**Default value**: `${target.value}`
 
 A directory to resolve and install the [dynamic dependency](https://github.com/moznion/sbt-spotless#dynamic-dependency).
 
