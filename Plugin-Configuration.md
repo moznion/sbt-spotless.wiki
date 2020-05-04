@@ -58,13 +58,13 @@ Specifier to disable [dynamic dependency](https://github.com/moznion/sbt-spotles
 
 Specifier to disable caching for [dynamic dependency](https://github.com/moznion/sbt-spotless#dynamic-dependency).
 
-### (sbt 1.x only) `checkOnCompile`: Boolean
+### (sbt 1.3 only) `checkOnCompile`: Boolean
 
 **Default value**: `false`
 
 If this value is `true`, it hooks `spotlessCheck` task on a compile phase.
 
-### (sbt 1.x only) `applyOnCompile`: Boolean
+### (sbt 1.3 only) `applyOnCompile`: Boolean
 
 **Default value**: `false`
 
