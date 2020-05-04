@@ -69,4 +69,4 @@ If this value is `true`, it hooks `spotlessCheck` task on a compile phase.
 **Default value**: `false`
 
 If this value is `true`, it hooks `spotlessApply` task on a compile phase.  
-This parameter overrides the `checkOnCompile option if that is used.
+This parameter overrides the `checkOnCompile` option if that is used.
