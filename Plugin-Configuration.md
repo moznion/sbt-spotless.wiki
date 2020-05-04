@@ -14,6 +14,8 @@ lazy val root = (project in file("."))
       dynamicDependencyCacheDir = null,
       disableDynamicDependencyCache = false,
       disableDynamicDependencyResolving = false,
+      checkOnCompile = false,
+      applyOnCompile = false,
     ),
   )
 ```
@@ -55,3 +57,16 @@ Specifier to disable [dynamic dependency](https://github.com/moznion/sbt-spotles
 **Default value**: `false`
 
 Specifier to disable caching for [dynamic dependency](https://github.com/moznion/sbt-spotless#dynamic-dependency).
+
+### (sbt 1.x only) `checkOnCompile`: Boolean
+
+**Default value**: `false`
+
+If this value is `true`, it hooks `spotlessCheck` task on a compile phase.
+
+### (sbt 1.x only) `applyOnCompile`: Boolean
+
+**Default value**: `false`
+
+If this value is `true`, it hooks `spotlessApply` task on a compile phase.  
+This parameter overrides the `checkOnCompile option if that is used.
