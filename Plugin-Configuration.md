@@ -58,6 +58,12 @@ Specifier to disable [dynamic dependency](https://github.com/moznion/sbt-spotles
 
 Specifier to disable caching for [dynamic dependency](https://github.com/moznion/sbt-spotless#dynamic-dependency).
 
+### `noFailOnViolated`: Boolean
+
+**Default value**: `false`
+
+If this value is set `true`, a task won't fail even if a task detects any violation.
+
 ### (sbt 1.3 only) `checkOnCompile`: Boolean
 
 **Default value**: `false`
